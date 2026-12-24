@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rishi Shekhar | Mechanical Engineering Portfolio</title>
+<meta name="description" content="Selected engineering projects by Rishi Shekhar at PEC Chandigarh. Watch Juggernaut walk, explore an 81:1 cycloidal gearbox and see a fired-heater thermal study.">
+<meta name="theme-color" content="#202731">
+<meta property="og:title" content="Rishi Shekhar | Mechanical Engineering">
+<meta property="og:description" content="Walking robots, cycloidal drives and thermal analysis. Selected work at PEC Chandigarh.">
+<meta property="og:image" content="https://rishi-shekharr.github.io/assets/assembly.jpg">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="portfolio.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#projects">Skip to projects</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M6 3.7a1 1 0 0 1 1.6-.9l13 8.3a1 1 0 0 1 0 1.8l-13 8.3a1 1 0 0 1-1.6-.9z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path fill="currentColor" d="M5 4h5v16H5zM14 4h5v16h-5z"/></symbol>
+
+</defs></svg>
+<main><div class="intro">
+<header class="wrap"><a href="#top" class="brand" aria-label="Rishi Shekhar home"><img src="assets/mark.svg" alt="" width="34" height="34">RS</a>
+<nav aria-label="Main"><a href="#projects">Projects</a><a href="https://github.com/Rishi-Shekharr">GitHub</a><a class="contact" href="#about">About</a></nav></header>
+<section class="hero wrap" aria-labelledby="name">
+<div class="intro-text">
+<div class="eyebrow"><i></i>Mechanical engineering</div>
+<h1 id="name">Rishi<br>Shekhar<span>.</span></h1>
+<p>I build walking robots and design mechanisms. I study mechanical engineering at Punjab Engineering College, Chandigarh.</p>
+<a class="cta" href="#juggernaut" id="watch"><svg aria-hidden="true"><use href="#play"/></svg>Watch the robot walk</a>
+</div>
+<figure class="model">
+<div class="stage">
+<video id="assembly" muted playsinline preload="none" poster="assets/assembly.jpg" src="assets/assembly.mp4" aria-label="Exploded CAD parts assembling into Juggernaut, a two-legged robot"></video>
+</div>
+<figcaption>
+<button type="button" class="control" id="animate" aria-label="Play assembly"><svg aria-hidden="true"><use href="#play"/></svg></button>
+<div><b>Juggernaut</b><span>CAD assembly</span></div>
+<input type="range" min="0" max="1000" value="1000" step="1" id="scrub" aria-label="Assembly progress" aria-valuetext="100 percent">
+</figcaption>
+</figure>
+</section>
+</div>
+<div class="wrap work" id="projects">
+<div class="section-title"><h2>Selected work</h2><span>PEC Chandigarh &nbsp; / &nbsp; Class of 2028</span></div>
+<article id="juggernaut">
+<figure class="media">
+<video id="robot" controls playsinline muted preload="none" width="720" height="800" poster="assets/field.jpg" src="assets/field.mp4" aria-label="Juggernaut walking and turning without support on a tiled terrace"></video>
+<figcaption class="switch" aria-label="Choose a robot video"><button type="button" aria-pressed="true" data-video="field">Physical test</button><button type="button" aria-pressed="false" data-video="simulation">Simulation</button></figcaption>
+</figure>
+<div class="copy">
+<div class="eyebrow"><i></i>Robotics</div>
+<h3>Juggernaut</h3>
+<p class="lead">A 3D-printed biped that walks and turns under its own power.</p>
+<p>I designed the chassis in Fusion, printed the parts in PLA and assembled four driven joints per leg. An ESP32 runs the gait controller at 50 Hz, applying corrections learned in Genesis.</p>
+<p>During testing, the feet clipped each other. I traced the problem to roughly 10° of hip sag, fitted 4 mm spacers at both hips and added rubber soles for grip.</p>
+<dl><div><dt>Mass</dt><dd>1.13 kg</dd></div><div><dt>Leg joints</dt><dd>8</dd></div><div><dt>Control loop</dt><dd>50 Hz</dd></div></dl>
+<a class="textlink" href="https://github.com/Rishi-Shekharr/Juggernaut">Explore the code on GitHub</a>
+</div>
+</article>
+<article id="gearbox">
+<figure class="media">
+<video controls muted loop playsinline width="896" height="864" preload="none" poster="assets/cycloid.jpg" src="assets/cycloid.mp4" aria-label="SolidWorks animation of the cycloidal disc and output carrier"></video>
+<figcaption class="caption">SolidWorks motion study</figcaption>
+</figure>
+<div class="copy">
+<div class="eyebrow"><i></i>Mechanical design</div>
+<h3>Two-stage cycloidal gearbox</h3>
+<p class="lead">An 81:1 speed reduction from two 9:1 stages in series.</p>
+<p>I paired a nine-lobe disc with ten housing rollers in each stage. One revolution of the eccentric shaft turns the disc 40° in the opposite direction.</p>
+<p>The output pins pick up the rotation while the disc orbits. I allowed for twice the shaft eccentricity in the diameter of the pin holes to accommodate that motion.</p>
+<dl><div><dt>Disc lobes</dt><dd>9</dd></div><div><dt>Ring rollers</dt><dd>10</dd></div><div><dt>Overall ratio</dt><dd>81:1</dd></div></dl>
+</div>
+</article>
+<article id="heater">
+<figure class="media">
+<img src="assets/tube.svg" width="720" height="635" loading="lazy" alt="Schematic of a heated steel tube. Coke on the inside wall adds thermal resistance between the steel and the process fluid.">
+<figcaption class="caption">Tube cross-section &nbsp; / &nbsp; Schematic, not to scale</figcaption>
+</figure>
+<div class="copy">
+<div class="eyebrow"><i></i>Thermal analysis</div>
+<h3>Coke build-up in a fired-heater tube</h3>
+<p class="lead">How does a deposit inside a furnace tube affect the temperature of the steel?</p>
+<p>I built a 3D model in ANSYS Mechanical and varied the internal coke layer from 0 to 3 mm under uneven heating. I checked peak wall temperatures with hand calculations and mesh refinement.</p>
+<p>I then compared hoop and axial stresses under internal pressure and thermal loading with allowable limits to assess when the tube would need cleaning.</p>
+<dl><div><dt>Tube diameter</dt><dd>114.3 mm</dd></div><div><dt>Coke thickness</dt><dd>0–3 mm</dd></div></dl>
+</div>
+</article>
+</div>
+</main>
+<footer id="about"><div class="wrap">
+<div class="eyebrow"><i></i>About me</div>
+<h2>Rishi Shekhar</h2>
+<p>I’m studying mechanical engineering at PEC Chandigarh, graduating in 2028. I’m looking for internships in mechanical design, robotics and simulation.</p>
+<a class="profile" href="https://github.com/Rishi-Shekharr">github.com/Rishi-Shekharr</a>
+<div class="foot"><span>Rishi Shekhar &nbsp; / &nbsp; Chandigarh, India</span><a href="#top">Back to top</a></div>
+</div></footer>
+</body></html>

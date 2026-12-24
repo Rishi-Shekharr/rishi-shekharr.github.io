@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 635" width="720" height="635">
+<defs>
+<pattern width="34" height="34" patternUnits="userSpaceOnUse" id="grid"><path d="M0 34V0H34" stroke="#dbe2e9" fill="none" stroke-width="1.8"/></pattern>
+<pattern width="8" height="8" patternUnits="userSpaceOnUse" id="cuts"><path d="M0 0L8 8" stroke="#9aacc1" stroke-width="2"/></pattern>
+<linearGradient id="steel" x1="0" y1="0" x2="0.52" y2="1"><stop stop-color="#ff8854"/><stop offset=".6" stop-color="#b6c3d0"/><stop offset="1" stop-color="#8198b1"/></linearGradient>
+</defs>
+<rect width="720" height="635" fill="#eef2f6"/><rect width="720" height="635" fill="url(#grid)"/>
+<g transform="translate(290 345)" stroke="#2b394d" stroke-width="2">
+<circle r="202" fill="url(#steel)"/><circle r="167" fill="#263345"/><circle r="167" fill="url(#cuts)" stroke="none"/><circle r="144" fill="#fff"/>
+<path d="M-226 0H225M0 -222V216" stroke="#57687b" stroke-width="1" stroke-dasharray="22 7 4 7"/>
+</g>
+<g stroke="#bd481d" stroke-width="4" fill="none">
+<path d="M124 106l36 54-20-6m20 6 1-20M204 71l20 64-17-12m17 12 6-19M290 66v53l-12-15m12 15 12-15M370 88l-11 38-8-17m8 17 15-9"/>
+</g>
+<g stroke="#2b394d" stroke-width="2" fill="none"><path d="M417 216l81-89h170M426 280l93-55h149M290 395l211 40h167"/></g>
+<g fill="#2b394d"><circle cx="417" cy="216" r="5"/><circle cx="426" cy="280" r="5"/><circle cx="290" cy="395" r="5"/></g>
+<g font-family="Arial,sans-serif" font-size="23" fill="#202b38" font-weight="bold"><text x="102" y="46" fill="#a9411a">Furnace heating</text><text x="502" y="115">Steel wall</text><text x="522" y="214">Coke layer</text><text x="522" y="254" font-weight="normal">0–3 mm</text><text x="504" y="424">Process fluid</text><text x="290" y="601" text-anchor="middle" font-size="21" font-weight="normal">114.3 mm steel tube</text></g></svg>
