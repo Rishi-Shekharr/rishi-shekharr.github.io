@@ -3,7 +3,7 @@ const toggle = document.querySelector('#animate')
 const range = document.querySelector('#scrub')
 const robot = document.querySelector('#robot')
 const buttons = document.querySelectorAll('[data-video]')
-const media = document.querySelectorAll('video')
+const media = document.querySelectorAll('article video')
 const play = video => video.play().catch(() => { video.controls = true })
 for (const video of media) {
   video.addEventListener('play', () => {
@@ -27,6 +27,13 @@ function progress(n) {
   range.style.setProperty('--progress', n/10 + '%')
   range.setAttribute('aria-valuetext',Math.round(n/10)+' percent')
 }
+// Keep the controls in sync even if autoplay started before this script loaded.
+if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  assembly.autoplay = false
+  assembly.pause()
+}
+updatePlay()
+progress(0)
 assembly.addEventListener('timeupdate', () => {
   if (assembly.duration) progress(Math.round(1000 * assembly.currentTime / assembly.duration))
 })

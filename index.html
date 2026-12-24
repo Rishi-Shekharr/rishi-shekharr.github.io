@@ -11,7 +11,7 @@
 <meta property="og:image" content="https://rishi-shekharr.github.io/assets/assembly.jpg">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
-<script src="portfolio.js" defer></script>
+<script src="portfolio.js?v=2" defer></script>
 </head>
 <body id="top">
 <a class="skip" href="#projects">Skip to projects</a>
@@ -32,12 +32,12 @@
 </div>
 <figure class="model">
 <div class="stage">
-<video id="assembly" muted playsinline preload="none" poster="assets/assembly.jpg" src="assets/assembly.mp4" aria-label="Exploded CAD parts assembling into Juggernaut, a two-legged robot"></video>
+<video id="assembly" autoplay muted loop playsinline preload="auto" poster="assets/assembly.jpg" src="assets/assembly.mp4" aria-label="Exploded CAD parts assembling into Juggernaut, a two-legged robot"></video>
 </div>
 <figcaption>
 <button type="button" class="control" id="animate" aria-label="Play assembly"><svg aria-hidden="true"><use href="#play"/></svg></button>
 <div><b>Juggernaut</b><span>CAD assembly</span></div>
-<input type="range" min="0" max="1000" value="1000" step="1" id="scrub" aria-label="Assembly progress" aria-valuetext="100 percent">
+<input type="range" min="0" max="1000" value="0" step="1" id="scrub" aria-label="Assembly progress" aria-valuetext="0 percent">
 </figcaption>
 </figure>
 </section>
