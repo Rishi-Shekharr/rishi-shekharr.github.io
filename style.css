@@ -71,6 +71,7 @@ dd{margin-top:6px;font-size:clamp(1.28rem,2.1vw,1.9rem);letter-spacing:-.04em;fo
 .scale i{display:block;height:10px;border-radius:3px;background:linear-gradient(to right,#00f 11.1%,#00b2ff 0 22.2%,#0ff 0 33.3%,#00ffb2 0 44.4%,#0f0 0 55.6%,#b2ff00 0 66.7%,#ff0 0 77.8%,#ffb200 0 88.9%,red 0)}
 .study{grid-column:1/-1;order:3;display:grid;grid-template-columns:45% 46%;justify-content:space-between;margin-top:clamp(40px,5vw,64px)}
 h4{margin:0 0 18px;font-size:1.23rem;letter-spacing:-.025em}
+.plot img{display:block;width:100%;height:auto;border-radius:10px;background:white}
 .chart svg{display:block;width:100%;height:auto;font-size:16px}
 .chart text{fill:var(--body)}.chart .value{fill:var(--ink);font-weight:600;font-size:18px}
 .chart .grid{stroke:var(--line)}.chart polyline{fill:none;stroke:#ac401a;stroke-width:2;stroke-linejoin:round}

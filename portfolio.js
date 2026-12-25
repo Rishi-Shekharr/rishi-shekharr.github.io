@@ -76,3 +76,14 @@ for (const b of cokes) b.addEventListener('click', () => {
   tube.alt = tubeText[b.dataset.coke]
   for (const other of cokes) other.setAttribute('aria-pressed', String(other === b))
 })
+const stress = document.querySelector('#stress')
+const tubes = document.querySelectorAll('[data-stress]')
+const stressText = {
+  clean: 'ANSYS von Mises stress on the inner wall of the cut-open clean tube. The stress is even along the flame side.',
+  coke30: 'ANSYS von Mises stress on the inner wall of the cut-open tube with 3 mm of coke. Two red bands mark the peak stress at the edges of the coke.'
+}
+for (const b of tubes) b.addEventListener('click', () => {
+  stress.src = 'assets/stress-'+b.dataset.stress+'.webp'
+  stress.alt = stressText[b.dataset.stress]
+  for (const other of tubes) other.setAttribute('aria-pressed', String(other === b))
+})

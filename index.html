@@ -10,8 +10,8 @@
 <meta property="og:description" content="Walking robots, cycloidal drives and thermal analysis. Selected work at PEC Chandigarh.">
 <meta property="og:image" content="https://rishi-shekharr.github.io/assets/assembly.jpg">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=3">
-<script src="portfolio.js?v=4" defer></script>
+<link rel="stylesheet" href="style.css?v=4">
+<script src="portfolio.js?v=5" defer></script>
 </head>
 <body id="top">
 <a class="skip" href="#projects">Skip to projects</a>
@@ -95,6 +95,23 @@
 <tr><th scope="row">Finer mesh<small>3 mm of coke</small></th><td>613.42 °C<small>122,284 nodes</small></td><td>613.39 °C<small>82,008 nodes</small></td></tr></tbody>
 </table>
 <p>Average heat flux is 40&nbsp;kW/m², rising to 72&nbsp;kW/m² on the flame side. The oil flows at 2&nbsp;m/s.</p>
+</div>
+</div>
+<div class="study">
+<figure class="plot">
+<h4>Stress inside the tube, MPa</h4>
+<img id="stress" src="assets/stress-coke30.webp" width="1330" height="1010" loading="lazy" alt="ANSYS von Mises stress on the inner wall of the cut-open tube with 3 mm of coke. Two red bands mark the peak stress at the edges of the coke.">
+<div class="scale" role="img" aria-label="Colour scale from 0 in blue to 135 MPa in red, the same for both tubes"><i></i><span>0</span><span>45</span><span>90</span><span>135 MPa</span></div>
+<div class="switch" role="group" aria-label="Choose a tube"><button type="button" aria-pressed="false" data-stress="clean">No coke</button><button type="button" aria-pressed="true" data-stress="coke30">3 mm</button></div>
+</figure>
+<div>
+<h4>Strength checks, 3 mm of coke</h4>
+<table>
+<thead><tr><th scope="col">Check</th><th scope="col">Stress</th><th scope="col">Limit</th></tr></thead>
+<tbody><tr><th scope="row">Long-term pressure<small>Hot spot, 613 °C</small></th><td>12.1 MPa<small>Hoop</small></td><td>103 MPa<small>100,000 h rupture</small></td></tr>
+<tr><th scope="row">Heating cycles<small>Edge of the coke</small></th><td>129.5 MPa<small>Von Mises</small></td><td>251 MPa<small>Twice yield</small></td></tr></tbody>
+</table>
+<p>Coke raises the peak stress from 73.7 to 129.5&nbsp;MPa and moves it to the edge of the deposit. The oil pressure is 2&nbsp;MPa, and the limits are for TP347H stainless steel.</p>
 </div>
 </div>
 </article>
