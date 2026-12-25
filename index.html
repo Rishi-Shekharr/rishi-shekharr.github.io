@@ -10,8 +10,8 @@
 <meta property="og:description" content="Walking robots, cycloidal drives and thermal analysis. Selected work at PEC Chandigarh.">
 <meta property="og:image" content="https://rishi-shekharr.github.io/assets/assembly.jpg">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
-<script src="portfolio.js?v=2" defer></script>
+<link rel="stylesheet" href="style.css?v=3">
+<script src="portfolio.js?v=4" defer></script>
 </head>
 <body id="top">
 <a class="skip" href="#projects">Skip to projects</a>
@@ -75,16 +75,41 @@
 </article>
 <article id="heater">
 <figure class="media">
-<img src="assets/tube.svg" width="720" height="635" loading="lazy" alt="Schematic of a heated steel tube. Coke on the inside wall adds thermal resistance between the steel and the process fluid.">
-<figcaption class="caption">Tube cross-section &nbsp; / &nbsp; Schematic, not to scale</figcaption>
+<img id="tube" src="assets/heater-coke30.webp" width="1260" height="850" loading="lazy" alt="ANSYS temperature plot of the tube with 3 mm of coke. A hot spot sits over the coke on the flame side.">
+<div class="scale" role="img" aria-label="Colour scale from 400 °C in blue to 625 °C in red, the same for all three tubes"><i></i><span>400 °C</span><span>475</span><span>550</span><span>625 °C</span></div>
+<figcaption class="switch" aria-label="Choose a coke thickness"><button type="button" aria-pressed="false" data-coke="clean">No coke</button><button type="button" aria-pressed="false" data-coke="coke15">1.5 mm</button><button type="button" aria-pressed="true" data-coke="coke30">3 mm</button></figcaption>
 </figure>
 <div class="copy">
 <div class="eyebrow"><i></i>Thermal analysis</div>
 <h3>Coke build-up in a fired-heater tube</h3>
-<p class="lead">How does a deposit inside a furnace tube affect the temperature of the steel?</p>
-<p>I built a 3D model in ANSYS Mechanical and varied the internal coke layer from 0 to 3 mm under uneven heating. I checked peak wall temperatures with hand calculations and mesh refinement.</p>
+<p class="lead">3 mm of coke inside a furnace tube makes the steel 138&nbsp;°C hotter.</p>
+<p>I modelled a steel tube in ANSYS Mechanical, carrying thermal oil at 400&nbsp;°C and heated mostly from one side. I then lined the middle 100&nbsp;mm of the bore with coke, first 1.5&nbsp;mm thick and then 3&nbsp;mm.</p>
+<p>Coke conducts heat poorly, so the steel behind it struggles to pass its heat to the oil. With the same heating, a hot spot forms on the flame side.</p>
 <p>I then compared hoop and axial stresses under internal pressure and thermal loading with allowable limits to assess when the tube would need cleaning.</p>
-<dl><div><dt>Tube diameter</dt><dd>114.3 mm</dd></div><div><dt>Coke thickness</dt><dd>0–3 mm</dd></div></dl>
+<dl><div><dt>Tube diameter</dt><dd>114.3 mm</dd></div><div><dt>Clean peak</dt><dd>476 °C</dd></div><div><dt>3 mm peak</dt><dd>613 °C</dd></div></dl>
+</div>
+<div class="study">
+<figure class="chart">
+<h4>Peak steel temperature, °C</h4>
+<svg viewBox="20 18 440 290" role="img" aria-label="Line graph. Peak steel temperature is 476 °C with no coke, 551 °C with 1.5 mm and 613 °C with 3 mm.">
+<line class="grid" x1="62" x2="450" y1="250" y2="250"/><text x="50" y="255" text-anchor="end">400</text>
+<line class="grid" x1="62" x2="450" y1="162" y2="162"/><text x="50" y="167" text-anchor="end">500</text>
+<line class="grid" x1="62" x2="450" y1="74" y2="74"/><text x="50" y="79" text-anchor="end">600</text>
+<polyline points="80,183.4 245,116.9 410,62.2"/>
+<circle cx="80" cy="183.4" r="6"/><text class="value" x="80" y="213" text-anchor="middle">476 °C</text><text x="80" y="275" text-anchor="middle">0</text>
+<circle cx="245" cy="116.9" r="6"/><text class="value" x="245" y="101" text-anchor="middle">551 °C</text><text x="245" y="275" text-anchor="middle">1.5</text>
+<circle cx="410" cy="62.2" r="6"/><text class="value" x="410" y="46" text-anchor="middle">613 °C</text><text x="410" y="275" text-anchor="middle">3</text>
+<text x="245" y="302" text-anchor="middle">Coke thickness, mm</text></svg>
+</figure>
+<div>
+<h4>Accuracy checks</h4>
+<table>
+<thead><tr><th scope="col">Check</th><th scope="col">Peak</th><th scope="col">Compared with</th></tr></thead>
+<tbody><tr><th scope="row">Hand calculation<small>Clean tube, even heating</small></th><td>442.75 °C</td><td>442.75 °C<small>ANSYS</small></td></tr>
+<tr><th scope="row">Finer mesh<small>3 mm of coke</small></th><td>613.42 °C<small>122,284 nodes</small></td><td>613.39 °C<small>82,008 nodes</small></td></tr></tbody>
+</table>
+<p>Average heat flux is 40&nbsp;kW/m², rising to 72&nbsp;kW/m² on the flame side. The oil flows at 2&nbsp;m/s.</p>
+</div>
 </div>
 </article>
 </div>

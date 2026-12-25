@@ -64,3 +64,15 @@ document.querySelector('#watch').addEventListener('click',e => {
   robot.scrollIntoView({block:'center'})
   robot.focus({preventScroll:true})
 })
+const tube = document.querySelector('#tube')
+const cokes = document.querySelectorAll('[data-coke]')
+const tubeText = {
+  clean: 'ANSYS temperature plot of the clean tube. The flame side is warmer along its whole length.',
+  coke15: 'ANSYS temperature plot of the tube with 1.5 mm of coke. A warm patch sits over the coke on the flame side.',
+  coke30: 'ANSYS temperature plot of the tube with 3 mm of coke. A hot spot sits over the coke on the flame side.'
+}
+for (const b of cokes) b.addEventListener('click', () => {
+  tube.src = 'assets/heater-'+b.dataset.coke+'.webp'
+  tube.alt = tubeText[b.dataset.coke]
+  for (const other of cokes) other.setAttribute('aria-pressed', String(other === b))
+})
