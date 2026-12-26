@@ -25,6 +25,7 @@ nav a:hover,.foot a:hover,.profile:hover{color:var(--coral)}
 h1{font-size:clamp(5.1rem,8.6vw,8rem);line-height:.9;letter-spacing:-.073em;margin:24px 0 25px;font-weight:650}
 h1 span{color:var(--coral)}
 .cswa-badge{display:flex;align-items:center;gap:8px;width:fit-content;max-width:100%;margin-bottom:16px;padding:8px 12px;border:1px solid #ff87567a;border-radius:6px;color:#f4f6f9;font-size:.875rem;line-height:1.35;letter-spacing:-.01em}
+@media(min-width:761px) and (max-width:820px),(max-width:375px){.cswa-badge{padding-inline:8px;gap:6px}.cswa-badge span{text-wrap:balance}}
 .cswa-badge svg{width:19px;height:19px;color:var(--coral)}
 .cswa-badge:hover,.cswa-badge:focus-visible{border-color:var(--coral);background:#ff87561a}
 .cswa-badge:hover span,.cswa-badge:focus-visible span{text-decoration:underline;text-underline-offset:3px}
